@@ -11,6 +11,5 @@
 * [**Requirements**](https://github.com/codestates/im37project14/wiki/Requirements)
 * [**DB schema**](https://github.com/codestates/im37project14/wiki/DB-schema)
 * [**Wireframe**](https://github.com/codestates/im37project14/wiki/Wireframe)
-* [**UI Design**](https://github.com/codestates/im37project14/wiki/UI-Design)
 * [**Final App View**](https://github.com/codestates/im37project14/wiki/Final-App-View)
 * [**API**](https://github.com/codestates/im37project14/wiki/API)
