@@ -12,4 +12,5 @@
 * [**DB schema**](https://github.com/codestates/im37project14/wiki/DB-schema)
 * [**API**](https://github.com/codestates/im37project14/wiki/API)
 * [**Wireframe**](https://github.com/codestates/im37project14/wiki/Wireframe)
+* [**Architecture**] (https://github.com/codestates/With_You_Camping/wiki/Architecture)
 * [**Final App View**](https://github.com/codestates/im37project14/wiki/Final-App-View)
