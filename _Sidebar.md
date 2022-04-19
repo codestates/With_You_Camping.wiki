@@ -7,7 +7,7 @@
 
 ### PLAN
 
-* [**🔨Tech Stack**](https://github.com/codestates/im37project14/wiki/%F0%9F%94%A8Tech-Stack)
+* [**Tech Stack**](https://github.com/codestates/im37project14/wiki/%F0%9F%94%A8Tech-Stack)
 * [**Requirements**](https://github.com/codestates/im37project14/wiki/Requirements)
 * [**DB schema**](https://github.com/codestates/im37project14/wiki/DB-schema)
 * [**API**](https://github.com/codestates/im37project14/wiki/API)
