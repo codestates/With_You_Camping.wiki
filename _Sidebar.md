@@ -10,6 +10,6 @@
 * [**🔨Tech Stack**](https://github.com/codestates/im37project14/wiki/%F0%9F%94%A8Tech-Stack)
 * [**Requirements**](https://github.com/codestates/im37project14/wiki/Requirements)
 * [**DB schema**](https://github.com/codestates/im37project14/wiki/DB-schema)
+* [**API**](https://github.com/codestates/im37project14/wiki/API)
 * [**Wireframe**](https://github.com/codestates/im37project14/wiki/Wireframe)
 * [**Final App View**](https://github.com/codestates/im37project14/wiki/Final-App-View)
-* [**API**](https://github.com/codestates/im37project14/wiki/API)
