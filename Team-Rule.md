@@ -30,39 +30,60 @@
 |19:00	|develop|
 
 
-## commit 메시지 규칙
+## ✅ Git
 
-> "keyword + ) + 띄어쓰기 + 기능 관런"
-ex)git commit -m "feat) 로그인 기능"
+### Git Rule
+- .gitignore에 node_modules, .env, package-lock.json 기재하기
+- feature에서 분기되는 브랜치의 경우 feature/<기능|컴포넌트> 형식으로 작성하기
+- dev브랜치에서 feature브랜치 생성 후 feature 브랜치에서 작업하기
+- Pull Request만으로 dev 브랜치에 merge 하기 (dev와 master 브랜치에 직접 푸시하지 않기)
+- merge 후, 로컬과 원격에 있는 feature 브랜치 삭제하기
+- 개인 작업할 경우 다음날 09:00 전까지 dev 브랜치로 PR 보내기
 
-커밋 메시지는 제목과 본문으로 나누어 집니다. 한 줄만 작성해도 설명이 충분하다면 제목만으로도 괜찮습니다. 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. 다음은 제목과 본문을 작성하는 규칙입니다.
 
-- 제목과 본문을 한 줄 띄워 분리해 주세요.
-- 제목은 영문 기준 50자 이내로 적어주세요.
-- 제목 끝에 . 는 금지합니다.
-- 제목은 명령어로 작성합니다.
-- 본문은 50자마다 줄을 바꿔주세요.
+### Git Workflow
 
-### Keyword
-- feat : 새로운 기능 추가
-- fix : 버그 수정
-- docs : 문서 수정
-- style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우, 디자인 변경시
-- refactor : 코드 리펙토링
-- test : 테스트 코드, 리펙토링 테스트 코드 추가
-- build : 빌드 관련 파일 수정에 대한 커밋
-- chore : 자잘한 수정, 파일 삭제
-- add : 파일 추가
+#### Leader
+1. 초기 레포지토리를 받아 local에 클론하기
+2. master 브랜치에서 초기 세팅하기
+3. 그대로 dev 브랜치 생성하기
+4. 초기 레포지토리의 dev에 푸시 후 master 브랜치에 merge하기
 
-## git 
-1. main, dev 브렌치 push 금지 (보호)
-2. dev 에서 각 기능에 따른 feature 브랜치 생성
-3. feature 브랜치에서만 작업 후 push
-4. dev 브랜치에 Pull Request 규칙에 맞춰 작성 후 요청
-5. 팀장이 pull Request 확인 후, merge 하며 충돌 제거 
-6. 완성된 기능인 feature 브렌치는 확인 후 삭제
+#### Member
+1. fork 후 로컬에 clone하기
+2. dev 브랜치를 기반으로 feature 브랜치 생성하기
+3. feature 브랜치에서 완성되면 해당 브랜치로 푸시하기
+4. P/R을 upstream dev 브랜치로 요청하기
+5. (업데이트가 있을 때) upstream으로부터 pull하여 최신화된 정보 동기화하기
 
-***
+
+
+### Commit
+
+#### 올바른 커밋 메세지 작성 예
+```js
+Server [ADD] login auth 
+```
+
+#### Commit Message Rule
+- <작업 영역> [Commit Type] <작업 내용> 순서로 작성하기
+- 첫 글자와 커밋 타입은 대문자 사용하기
+- <작업 영역>에는 Server 인지 Client 인지 적기
+- Commit Type 제외한 나머지 부분은 명사 사용하기(동명사, 관사 사용하지 말기)
+- 줄 바꿈을 통해서 제목과 본문을 구분하기
+
+#### Commit Type 
+
+|Type	|Description	|
+|:--:|:--:|
+|FIX	|올바르지 않은 동작을 수정	|
+|ADD	|코드나 테스트, 예제, 문서 등의 추가	|
+|REMOVE	|코드의 삭제|	
+|USE	|특별히 무언가를 사용해 구현	|
+|REFACTOR	|코드 리팩터링	|	
+|IMPROVE	|호환성, 테스트 커버리지, 성능, 검증 기능, 접근성 등 향상	|
+|REVISE	|문서의 개정	|
+|RENAME	|폴더, 파일, 함수, 변수 이름 변경||	
 
 ## code Style 
 
