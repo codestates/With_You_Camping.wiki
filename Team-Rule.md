@@ -62,7 +62,7 @@
 
 #### 올바른 커밋 메세지 작성 예
 ```js
-Server [ADD] login auth 
+[ADD] login auth 
 ```
 
 #### Commit Message Rule
