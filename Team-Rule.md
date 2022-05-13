@@ -104,19 +104,23 @@
   - styled-components (5.3.5)
   - axios (0.26.1)
 - Back-end
+    - aws-sdk (2.1119.0)
+    - axios (0.26.1)
     - bcrypt (5.0.1)
     - cookie-parser (1.4.6)
     - cors (2.8.5)
     - dotenv (16.0.0)
     - express (4.17.3)
+    - google-auth-library (8.0.2)
     - helmet (5.0.2)
     - jsonwebtoken (8.5.1)
     - morgan (1.10.0)
     - multer (1.4.4)
+    - multer-s3 (2.10.0)
     - mysql2 (2.3.3)
-    - sequelize (6.18.0)
+    - pm2 (5.2.0)
+    - sequelize (6.19.0)
     - sequelize-cli (6.4.1)
-    - nodemon (2.0.15)
 
 ---
 ## ✅ Code Style
