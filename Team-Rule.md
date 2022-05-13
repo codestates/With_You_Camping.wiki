@@ -97,12 +97,15 @@
 ## ✅ Stack Version
 
 - npm (8.1.0)
+
 - node (16.13.0)
+
 - Front-end
   - React (18.0.0)
   - react-router-dom (6.3.0)
   - styled-components (5.3.5)
   - axios (0.26.1)
+
 - Back-end
     - aws-sdk (2.1119.0)
     - axios (0.26.1)
