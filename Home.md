@@ -2,7 +2,7 @@
 
 ### Logo:  With You Camping
 
-![image](https://user-images.githubusercontent.com/90601162/163906231-3254f3e5-63eb-402a-af8e-24557d6831be.png)
+![image](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/36e56bcb-5500-4ea6-a020-639fdded81b8/Untitled.jpeg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220513%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220513T103923Z&X-Amz-Expires=86400&X-Amz-Signature=d0c54186b3d231cdc78343f2b188dd2d54c17c14637893d6e86f37f75666b069&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.jpeg%22&x-id=GetObject)
 
 
 ## About
