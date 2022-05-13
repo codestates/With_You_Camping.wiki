@@ -100,11 +100,22 @@
 
 - node (16.13.0)
 
-- Front-end
+ - Front-end
   - React (18.0.0)
+  - react-dom (18.0.0)
   - react-router-dom (6.3.0)
   - styled-components (5.3.5)
   - axios (0.26.1)
+  - browser-image-compression (2.0.0)
+  - dotenv (16.0.0)
+  - intersection-observer (0.12.0)
+  - react-google-login (5.2.2)
+  - react-icons (4.3.1)
+  - react-loading (2.0.3)
+  - react-scripts (5.0.1)
+  - start (5.1.0)
+  - styled-reset (4.3.4)
+  - web-vitals (2.1.4)
 
 - Back-end
     - aws-sdk (2.1119.0)
