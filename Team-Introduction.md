@@ -41,9 +41,10 @@
   
 > **Stack**
 >
-><img src="https://img.shields.io/badge/axios-blue?style=for-the-badge&logo= Query&logoColor=blue"><img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://img.shields.io/badge/ReactQuery-FF4154?style=for-the-badge&logo=React Hook&logoColor=white"><img src="https://img.shields.io/badge/REDUX-764ABC?style=for-the-badge&logo=Redux&logoColor=white"><img src="https://img.shields.io/badge/styled components-hotpink?style=for-the-badge&logo=styled-components&logoColor=white"><img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"><img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+><img src="https://img.shields.io/badge/axios-blue?style=for-the-badge&logo= Query&logoColor=blue"><img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://img.shields.io/badge/ReactHook-FF4154?style=for-the-badge&logo=React Hook&logoColor=white"><img src="https://img.shields.io/badge/styled components-hotpink?style=for-the-badge&logo=styled-components&logoColor=white"><img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"><img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"><img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+
 
 > Worklog
-- 랜딩 페이지, 마이 페이지 제작 및 기능 구현
+- 랜딩 페이지, 모달 로그인, 회원가입 , 마이 페이지 제작 및 기능 구현
 - HTTPS 배포 및 자동화
 - 반응형 CSS 구현
