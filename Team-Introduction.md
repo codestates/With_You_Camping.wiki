@@ -1,7 +1,7 @@
 ## 이은주
 > **Role** : Team Leader
 >
-> **Position** : full stack / FE(Front-End), BE(Back-End)
+> **Position** : FE(Front-End), BE(Back-End)
   
 > **Stack**
 > 
@@ -19,19 +19,18 @@
 ## 박재현
 > **Role** : Team Member
 >
-> **Position** : full stack / FE(Front-End), BE(Back-End)
+> **Position** : FE(Front-End), BE(Back-End)
   
 > **Stack**
 > 
-><img src="https://img.shields.io/badge/axios-blue?style=for-the-badge&logo=Query&logoColor=blue"><img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><img src="https://img.shields.io/badge/ReactHook-FF4154?style=for-the-badge&logo=React Query&logoColor=white"><img src="https://img.shields.io/badge/styled components-hotpink?style=for-the-badge&logo=styled-components&logoColor=white"><img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"><img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
->
-><img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON Web Tokens&logoColor=white"><img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"><img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"><img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express&logoColor=white"><img src="https://img.shields.io/badge/OAuth2.0-9cf?style=for-the-badge&logo=&logoColor=white"><img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"><img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+><img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"> <img src="https://img.shields.io/badge/Express-black?style=for-the-badge&logo=Express&logoColor=white"> <img src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white"> ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=green) <img src="https://img.shields.io/badge/amazonaws-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
+ <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> ![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white) <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
 
 > Worklog
-- 전반적인 서버 API 작업 및 HTTPS 배포
 - 클라이언트-서버 기능 구현 및 에러 처리
 - 소셜 로그인(구글, 카카오, 네이버) 기능 구현
 - 카카오 맵 API 를 통해 위치 기반 서비스 기능 구현
+- 서버 API 작업 및 HTTPS 배포
 
 
 ## 오일중
@@ -45,7 +44,9 @@
 
 
 > Worklog
-- 랜딩 페이지, 모달 로그인, 회원가입 제작 및 구현
-- 마이 페이지, 회원정보 수정 제작 및 기능 구현
 - 클라이언트 HTTPS 배포 및 자동화
 - 반응형 CSS 구현
+- 랜딩 페이지, 로그인 및 회원가입 모달 제작
+- 마이 페이지, 회원정보 수정 페이지 제작
+
+
