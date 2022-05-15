@@ -11,8 +11,8 @@
 
 > Worklog
 - 회원가입, 로그인 기능 구현
-- Swagger를 통해 API 문서 작성
-- OpenWeather API를 통해 지역별 날씨 정보 제공
+- API 문서 작성 (Swagger)
+- 날씨 정보 제공(OpenWeather API)
 - 홈페이지 로고 및 CSS 디자인
   
 
@@ -28,9 +28,10 @@
 
 > Worklog
 - 클라이언트-서버 기능 구현 및 에러 처리
+- 서버 API 작업 및 HTTPS 배포
 - 소셜 로그인(구글, 카카오, 네이버) 기능 구현
 - 카카오 맵 API 를 통해 위치 기반 서비스 기능 구현
-- 서버 API 작업 및 HTTPS 배포
+
 
 
 ## 오일중
